@@ -1,4 +1,4 @@
-# node-server-setup-guide
+# NodeJS Server Development Setup Guide
 Steps I always have to go through when setting up a new NodeJS/PostgreSQL back-end.
 
 
