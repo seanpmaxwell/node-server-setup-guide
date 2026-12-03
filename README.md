@@ -69,10 +69,8 @@ Host project-1 project-2
 - Install n (version manager for node): `sudo npm i -g n`.
 - Use 'n' to install the latest lts (long-term-support) version of node: `sudo n lts`.
 - Restart the shell to switch to the latest version of node.
-- Install ts-node to run development files: `sudo npm i -g ts-node`.
-- Install typescript globally to build development files (with the tsc command): `sudo npm install -g typescript`.
 
-## <a name="encrypt"></a> Encrypting .env files
+## <a name="encrypt"></a> Encrypting .env files with `gitcrypt`
 - Run a git commit if you've made any changes to the repo. Must have clean working directory to run unlock.
 - Install git-crypt: `sudo apt-get install -y git-crypt`.
 - In the terminal, go into the project directory.
