@@ -3,13 +3,45 @@ Steps I always have to go through when setting up a new NodeJS/PostgreSQL back-e
 
 
 ## Table of Contents ##
+* [Setup OrbStack Container](#setup-orbstack-container)
 * [Install Node](#install-node)
 * [Setup git](#setup-git)
 * [Unlocking .env file](#encrypt)
 * [Database/Postgresql](#database-psql)
 
 
-## <a name="install-node"></a> Install Node ##
+## <a name="setup-orbstack-container"></a> Setup OrbStack Container (if using it)
+
+- If you have multiple OrbStack containers, you need to update: `/Users/<whoami>/.ssh/config`
+- Remove the angle brackets and don't use quotes. SSH reads quotes as part of the name, so Host "project-1-name" wouldn't match ssh project-1-name.
+- Find the names with orb list for machine names and whoami inside the machine for the username.
+- Add a machine by copying a Host/User block and adding its alias to the shared Host line at the bottom.
+
+```config
+# Added by OrbStack: 'orb' SSH host for Linux machines
+# This only works if it's at the top of ssh_config (before any Host blocks).
+# This won't be added again if you remove it.
+Include ~/.orbstack/ssh/config
+
+# One block per OrbStack machine.
+# Host = the short name you'll type (ssh <alias>, or the VS Code host)
+# User = <linux-username>@<orbstack-machine-name>  (see `orb list`)
+
+Host project-1
+  User <linux-username>@<machine-1-name>
+
+Host project-2
+  User <linux-username>@<machine-2-name>
+
+# Shared settings: list every alias from above on this Host line.
+Host project-1 project-2
+  HostName 127.0.0.1
+  Port 32222
+  IdentityFile ~/.orbstack/ssh/id_ed25519
+  IdentitiesOnly yes
+```
+
+## <a name="install-node"></a> Install Node
 - Update Ubuntu: `sudo apt-get update`.
 - Install node: `sudo apt install nodejs`. Verify it worked with: `node -v`.
 - Install npm (node-package-manager): `sudo apt install npm`. Verify with `npm -v`.
@@ -20,7 +52,7 @@ Steps I always have to go through when setting up a new NodeJS/PostgreSQL back-e
 - Install typescript globally to build development files (with the tsc command): `sudo npm install -g typescript`.
 
 
-## <a name="setup-git"></a> Setup git ##
+## <a name="setup-git"></a> Setup git
 - Create a github account if you don't have one. 
 - Install/setup git:
     - `sudo apt install git`
@@ -39,7 +71,7 @@ Steps I always have to go through when setting up a new NodeJS/PostgreSQL back-e
     - Clone the repo: `git clone git@github.com:seanpmaxwell/repo_name_here`
 
 
-## <a name="encrypt"></a> Encrypting .env files ##
+## <a name="encrypt"></a> Encrypting .env files
 - Run a git commit if you've made any changes to the repo. Must have clean working directory to run unlock.
 - Install git-crypt: `sudo apt-get install -y git-crypt`.
 - In the terminal, go into the project directory.
