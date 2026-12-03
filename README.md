@@ -4,8 +4,8 @@ Steps I always have to go through when setting up a new NodeJS/PostgreSQL back-e
 
 ## Table of Contents ##
 * [Setup OrbStack Container](#setup-orbstack-container)
-* [Install Node](#install-node)
 * [Setup git](#setup-git)
+* [Install Node](#install-node)
 * [Unlocking .env file](#encrypt)
 * [Database/Postgresql](#database-psql)
 
@@ -43,16 +43,6 @@ Host project-1 project-2
 
 - After adding a new container (machine), run `ssh "Host from config file"` so that your computer is authenticated with it.
 
-## <a name="install-node"></a> Install Node
-- Update Ubuntu: `sudo apt-get update`.
-- Install node: `sudo apt install nodejs`. Verify it worked with: `node -v`.
-- Install npm (node-package-manager): `sudo apt install npm`. Verify with `npm -v`.
-- Install n (version manager for node): `sudo npm i -g n`.
-- Use 'n' to install the latest lts (long-term-support) version of node: `sudo n lts`.
-- Restart the shell to switch to the latest version of node.
-- Install ts-node to run development files: `sudo npm i -g ts-node`.
-- Install typescript globally to build development files (with the tsc command): `sudo npm install -g typescript`.
-
 
 ## <a name="setup-git"></a> Setup git
 - Create a github account if you don't have one. 
@@ -72,6 +62,15 @@ Host project-1 project-2
         - Hi excid3! You've successfully authenticated, but GitHub does not provide shell access.
     - Clone the repo: `git clone git@github.com:seanpmaxwell/repo_name_here`
 
+## <a name="install-node"></a> Install Node
+- Update Ubuntu: `sudo apt-get update`.
+- Install node: `sudo apt install nodejs`. Verify it worked with: `node -v`.
+- Install npm (node-package-manager): `sudo apt install npm`. Verify with `npm -v`.
+- Install n (version manager for node): `sudo npm i -g n`.
+- Use 'n' to install the latest lts (long-term-support) version of node: `sudo n lts`.
+- Restart the shell to switch to the latest version of node.
+- Install ts-node to run development files: `sudo npm i -g ts-node`.
+- Install typescript globally to build development files (with the tsc command): `sudo npm install -g typescript`.
 
 ## <a name="encrypt"></a> Encrypting .env files
 - Run a git commit if you've made any changes to the repo. Must have clean working directory to run unlock.
