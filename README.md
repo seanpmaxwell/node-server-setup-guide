@@ -41,6 +41,8 @@ Host project-1 project-2
   IdentitiesOnly yes
 ```
 
+- After adding a new container (machine), run `ssh "Host from config file"` so that your computer is authenticated with it.
+
 ## <a name="install-node"></a> Install Node
 - Update Ubuntu: `sudo apt-get update`.
 - Install node: `sudo apt install nodejs`. Verify it worked with: `node -v`.
