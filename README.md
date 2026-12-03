@@ -60,7 +60,7 @@ Host project-1 project-2
     - `sudo apt install git`
     - `git config --global color.ui true`
     - `git config --global user.name "YOUR NAME"`
-    - `git config --global user.email "YOUR@EMAIL.com"`
+    - To stop your Mac's hostname getting into future commits, set your email to the noreply address: `git config --global user.email <github numeric id>+<github user name>@users.noreply.github.com`
     - `ssh-keygen -t rsa -b 4096 -C "YOUR@EMAIL.com"` (just hit enter at all the prompts)
     - `cat ~/.ssh/id_rsa.pub` (copy the output)
     - Go to `https://github.com/settings/keys`
