@@ -62,6 +62,43 @@ Host project-1 project-2
         - Hi excid3! You've successfully authenticated, but GitHub does not provide shell access.
     - Clone the repo: `git clone git@github.com:seanpmaxwell/repo_name_here`
 
+#### Do the first have of above as a single script
+
+```sh
+#!/usr/bin/env bash
+# Usage: ./setup-git.sh "Your Name" "<github numeric id>+<github user name>@users.noreply.github.com"
+set -euo pipefail
+
+if [ "$#" -lt 2 ]; then
+    echo "Usage: $0 \"YOUR NAME\" \"EMAIL\"" >&2
+    echo "Tip: use your GitHub noreply address as EMAIL to keep your hostname out of commits:" >&2
+    echo "     <github numeric id>+<github user name>@users.noreply.github.com" >&2
+    exit 1
+fi
+
+NAME="$1"
+EMAIL="$2"
+
+sudo apt install -y git
+
+git config --global color.ui true
+git config --global user.name "$NAME"
+git config --global user.email "$EMAIL"
+
+# Accept all defaults (empty passphrase, ~/.ssh/id_rsa); skip if a key already exists
+mkdir -p ~/.ssh
+chmod 700 ~/.ssh
+if [ -f ~/.ssh/id_rsa ]; then
+    echo "~/.ssh/id_rsa already exists; not overwriting it." >&2
+else
+    ssh-keygen -t rsa -b 4096 -C "$EMAIL" -f ~/.ssh/id_rsa -N ""
+fi
+
+echo
+echo "Public key (copy this to GitHub):"
+cat ~/.ssh/id_rsa.pub
+```
+
 ## <a name="install-node"></a> Install Node
 - Update Ubuntu: `sudo apt-get update`.
 - Install node: `sudo apt install nodejs`. Verify it worked with: `node -v`.
