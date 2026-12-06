@@ -62,7 +62,7 @@ Host project-1 project-2
         - Hi excid3! You've successfully authenticated, but GitHub does not provide shell access.
     - Clone the repo: `git clone git@github.com:seanpmaxwell/repo_name_here`
 
-#### Do the first have of above as a single script
+#### Do the first half of above as a single script:
 
 ```sh
 #!/usr/bin/env bash
