@@ -49,6 +49,13 @@ Host project-1 project-2
 - I recommend this guide [here](https://github.com/seanpmaxwell/OS-n-Hardware/blob/main/_generic-software-utils/git/git-ssh-setup.md) because it automates most of the process.
 
 ## <a name="install-node"></a> Install Node
+
+Follow the steps below OR install node/npm/n (n is a node version manager) all at once: 
+
+```sh
+curl -sL fsSl https://raw.githubusercontent.com/seanpmaxwell/node-server-setup-guide/refs/heads/main/install-node-script.sh | bash
+```
+
 - Update Ubuntu: `sudo apt-get update`.
 - Install node: `sudo apt install nodejs`. Verify it worked with: `node -v`.
 - Install npm (node-package-manager): `sudo apt install npm`. Verify with `npm -v`.
