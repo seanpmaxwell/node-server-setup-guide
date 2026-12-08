@@ -1,0 +1,23 @@
+{
+  "name": "template",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "seanpmaxwell",
+  "type": "module",
+  "main": "src/start.ts",
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "execa": "^10.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "code-divider": "^1.1.1",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
