@@ -26,6 +26,3 @@ hash -r
 echo "==> Installed versions"
 node -v
 npm -v
- 
-echo
-echo "Done. Open a new terminal (or run: hash -r) to use the new version."
