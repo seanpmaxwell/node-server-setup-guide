@@ -62,6 +62,7 @@ curl -sL fsSl https://raw.githubusercontent.com/seanpmaxwell/node-server-setup-g
 - Install n (version manager for node): `sudo npm i -g n`.
 - Use 'n' to install the latest lts (long-term-support) version of node: `sudo n lts`.
 - Restart the shell to switch to the latest version of node.
+- The `.gitignore` file in this repo is also geared towards node and ignores things like the `node_modules/` folder.
 
 ## <a name="encrypt"></a> Encrypting .env files with `gitcrypt`
 - Run a git commit if you've made any changes to the repo. Must have clean working directory to run unlock.
