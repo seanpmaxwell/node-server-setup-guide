@@ -1,0 +1,35 @@
+{
+  "editor.minimap.enabled": false,
+  "editor.rulers": [80],
+  "editor.tabSize": 2,
+
+  "workbench.sideBar.location": "right",
+  "workbench.editor.empty.hint": "hidden",
+
+  // JSDoc noise reduction
+  "js/ts.suggest.jsdoc.enabled": false,
+  "js/ts.suggest.jsdoc.generateReturns": false,
+
+  // Run code-divider on save
+  "emeraldwalk.runonsave": {
+    "commands": [
+      {
+        "match": "\\.(css|js|jsx|ts|tsx)$",
+        "cmd": "npx code-divider"
+      }
+    ]
+  },
+
+  // Path aliases
+  "js/ts.preferences.importModuleSpecifier": "shortest",
+
+  // Tailwind stuff
+  // "files.associations": { "*.css": "tailwindcss" },
+  // "tailwindCSS.classAttributes": ["sx"],
+  // "tailwindCSS.classFunctions": ["cn"],
+
+  // Shadcn stuff
+  // "json.schemaDownload.trustedDomains": {
+  //  "https://ui.shadcn.com/": true
+  // }
+}

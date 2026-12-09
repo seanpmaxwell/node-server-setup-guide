@@ -40,4 +40,5 @@ else
 fi
 
 echo
-echo "Public key created (copy this to GitHub):"
+echo "Public key (copy this to GitHub):"
+cat ~/.ssh/id_rsa.pub

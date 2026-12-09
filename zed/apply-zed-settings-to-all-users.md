@@ -1,4 +1,6 @@
-# This takes your current Zed settings and applies them to every user
+# Apply your Zed settings to all users
+
+This takes your current Zed settings and applies them to every user (macOS only).
 
 - You must be logged in as an admin.
 

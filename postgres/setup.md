@@ -1,4 +1,4 @@
-# Install Postgres: works for mac or linux
+# Install Postgres (Linux)
 
 - Install PostgreSQL:
   - `sudo apt update`

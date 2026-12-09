@@ -1,14 +1,18 @@
-# This sets Zed as the default text editor for all major well-known text file extensions
+# Set Zed as the default for most text files
+
+This sets Zed as the default text editor for the major well-known text file types.
 
 ## macOS
 
 - You must have `duti` installed.
-- You must run this as an `admin`.
+- You must run this as an admin.
 
 ```sh
 #!/bin/bash
 
-EXTENSIONS="js jsx mjs cjs ts tsx mts cts css scss vue svelte php
+EXTENSIONS="js jsx mjs cjs ts tsx mts cts css scss sass less styl stylus pcss postcss
+html htm xhtml xht shtml phtml svg php
+ejs erb hbs handlebars mustache pug jade njk twig liquid astro svelte vue
 c h cpp hpp rs go zig swift m java kt scala cs
 py rb pl lua r dart ex exs erl hs clj sql sh bash zsh
 txt md markdown log csv tsv json yaml yml toml xml ini conf cfg env"
@@ -83,6 +87,7 @@ duti -s dev.zed.Zed .xhtml all
 duti -s dev.zed.Zed .xht all
 duti -s dev.zed.Zed .shtml all
 duti -s dev.zed.Zed .phtml all
+duti -s dev.zed.Zed .php all
 duti -s dev.zed.Zed .svg all
 
 # Web/HTML-templates
@@ -145,6 +150,11 @@ duti -s dev.zed.Zed .json all
 duti -s dev.zed.Zed .yaml all
 duti -s dev.zed.Zed .yml all
 duti -s dev.zed.Zed .xml all
+duti -s dev.zed.Zed .toml all
+duti -s dev.zed.Zed .ini all
+duti -s dev.zed.Zed .conf all
+duti -s dev.zed.Zed .cfg all
+duti -s dev.zed.Zed .env all
 duti -s dev.zed.Zed public.plain-text all
 ```
 
