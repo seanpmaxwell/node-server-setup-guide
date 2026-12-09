@@ -16,6 +16,8 @@ My collection of setup guides and scripts: the steps I always have to go through
   - [Set up OrbStack containers](orbstack/setup.md)
 - **PostgreSQL**
   - [Install Postgres](postgres/setup.md)
+- **VS Code**
+  - [My VS Code settings](vscode/.vscode/settings.json)
 - **Zed**
   - [My Zed settings](zed/settings.json)
   - [Apply your Zed settings to all users](zed/apply-zed-settings-to-all-users.md)
@@ -24,7 +26,7 @@ My collection of setup guides and scripts: the steps I always have to go through
 
 ## Set up git
 
-- I recommend this guide [here](git/git-ssh-setup.md) because it automates most of the process.
+- I recommend [this guide](git/git-ssh-setup.md) because it automates most of the process.
 
 ## Install Node
 

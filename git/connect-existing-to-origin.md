@@ -1,5 +1,7 @@
 # Connecting a local repo to an already existing remote repo
 
+Check which remotes are set:
+
 ```sh
 git remote -v
 ```

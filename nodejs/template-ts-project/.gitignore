@@ -160,7 +160,3 @@ _raw-notes
 .DS_Store
 
 .kilo
-
-# VivienneOS build folder and image files
-work/
-*.img
