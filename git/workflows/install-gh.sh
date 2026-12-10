@@ -8,4 +8,4 @@ printf '%s\n' 'Types: deb' 'URIs: https://cli.github.com/packages' 'Suites: stab
 sudo apt update && sudo apt install gh;
 gh --version
 
-rehash;
+rehash; # if macOS use `hash r` if linux
