@@ -49,6 +49,32 @@ window-padding-x = 6
 window-padding-y = 4
 window-theme = dark
 macos-titlebar-style = native
+
+# Productivity Behavior
+# Keep more output to scroll back through (in bytes, about 50 MB)
+scrollback-limit = 50000000
+
+# Restore windows, tabs and splits after quitting
+window-save-state = always
+
+# Selecting text copies it
+copy-on-select = clipboard
+mouse-hide-while-typing = true
+
+# Left Option works as Alt (for Option+B / Option+F word jumps)
+macos-option-as-alt = left
+
+# Drop-down terminal from any app
+keybind = global:cmd+shift+period=toggle_quick_terminal
+
+# Notify when a long command finishes in the background
+notify-on-command-finish = unfocused
+notify-on-command-finish-action = no-bell,notify
+notify-on-command-finish-after = 30s
+
+# Fix display problems on remote servers over SSH
+# (replaces your existing shell-integration-features line)
+shell-integration-features = no-cursor,ssh-env,ssh-terminfo
 ```
 
 zsh config: `~/.zrshrc`
