@@ -5,14 +5,19 @@
   "license": "MIT",
   "author": "seanpmaxwell",
   "type": "module",
-  "main": "src/start.ts",
+  "main": "src/run-install.ts",
   "scripts": {
-    "start": "node src/start.ts",
-    "check": "tsc --noEmit"
+    "build": "npm run build",
+    "check": "tsc --noEmit",
+    "dev:commit": "git add -A && git commit -m \"routine commit\"",
+    "dev:compush": "npm run dev:commit && git push",
+    "start": "npm run start",
+    "test" "npm run test"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
     "code-divider": "^1.1.1",
+    "execa": "^10.2.1",
     "typescript": "^7.0.2"
   },
   "engines": {
