@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Ship development -> main through a GitHub pull request.
 # Usage: ./release.sh ["commit message"]
+# Usage from curl: `curl fsSL https://raw.githubusercontent.com/seanpmaxwell/tech-tools/refs/heads/main/git/workflows/release.sh | bash`
 # Requires: git, GitHub CLI (gh) logged in via `gh auth login`
 set -euo pipefail
 
