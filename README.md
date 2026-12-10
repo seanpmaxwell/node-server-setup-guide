@@ -24,14 +24,14 @@ My collection of setup guides and scripts: the steps I always have to go through
   - [Set Zed as the default for most text files](zed/set-zed-as-default-for-most-txt-files.md)
 
 
-## Set up git
+## One line installers Quick Glance
 
-- I recommend [this guide](git/git-ssh-setup.md) because it automates most of the process.
+#### Git: 
+```sh
+curl -fsSL https://raw.githubusercontent.com/seanpmaxwell/tech-tools/refs/heads/main/git/setup-local-ssh-creds.sh | bash -s -- <your github username>
+```
 
-## Install Node
-
-Install node/npm/n (n is a node version manager) all at once. See the [Install Node](nodejs/setup/readme.md) guide for the manual steps.
-
+#### Node:
 ```sh
 curl -fsSL https://raw.githubusercontent.com/seanpmaxwell/tech-tools/refs/heads/main/nodejs/setup/install-node-script.sh | bash
 ```
